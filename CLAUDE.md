@@ -15,9 +15,11 @@
   2. GitHub の機能（Actions、Secrets、Sync fork など）
 - 自作のワークフローやスクリプトは最後の手段とする。提案するときは、なぜ公式の方法にないのか（公式の方法では足りない理由）を説明する。
 
-## 機密情報
+## セキュリティ
 
 - IP アドレス・メールのドメイン・AWS の ARN などの機密情報はリポジトリに書かない。GitHub Secrets に置く。
+- セキュリティの基準は AWS の「Top 10 security items to improve in your AWS account」とする。
+- 本物の校務データを源内に入力しない。
 
 ## AWS の操作
 
