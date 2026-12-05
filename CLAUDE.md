@@ -26,6 +26,7 @@
 - AWS の操作は GitHub Actions（OIDC）だけで行う。ローカルや他の手段から直接操作しない。
 - デプロイ先は東京リージョン（ap-northeast-1）。
 - 費用を抑えるため、使うときだけデプロイし（`Deploy to -selfHostingDev` を手動実行）、使い終わったら `Destroy -selfHostingDev` を実行する。
+- Destroy のあと、us-east-1（バージニア北部）に `CloudFrontWafStack` の KMS キーが「有効」のまま残る（源内の仕様）。Claude は操作せず、説明が `Customer managed key for GenAI Web application (dev)` の鍵をコンソールで削除予約するよう、ユーザーにリマインドだけする。
 
 ## 本家の更新の取り込み
 
