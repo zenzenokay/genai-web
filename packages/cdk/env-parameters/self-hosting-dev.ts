@@ -41,7 +41,7 @@ export const selfHostingDevParams: Partial<StackInput> = {
    * 注意: '*' を外してホスト名の列挙に変える前に、登録済みの全チームの AI アプリのエンドポイントを棚卸しする。
    *       列挙から漏れた AI アプリは、実行も編集もできなくなる
    */
-  exAppInvokableHostnames: [],
+  exAppInvokableHostnames: ['qbft1h7hv1.execute-api.ap-northeast-1.amazonaws.com'],
 
   /**
    * ログレベル
